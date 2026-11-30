@@ -330,4 +330,4 @@ Geospatial datasets attributed to Central Water Commission (CWC), National Dam S
 
 ## Built With
 
-A lot of caffeine, questionable sleep schedules, and **Lohith G**.
+A lot of caffeine, questionable sleep schedules, by  **Lohith G**.
